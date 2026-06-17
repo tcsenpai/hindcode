@@ -1,0 +1,4 @@
+*.bak
+*.hindcode.bak
+.DS_Store
+/tmp/

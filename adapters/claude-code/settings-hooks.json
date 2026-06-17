@@ -1,0 +1,27 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "startup|resume|clear",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "$HOME/.claude/skills/hindsight-memory/bootstrap.sh"
+        },
+        {
+          "type": "command",
+          "command": "$HOME/.claude/hooks/inject-local-context.sh startup"
+        }
+      ]
+    }
+  ],
+  "UserPromptSubmit": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "$HOME/.claude/skills/hindsight-memory/user-prompt-check.sh"
+        }
+      ]
+    }
+  ]
+}
